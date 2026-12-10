@@ -4,9 +4,9 @@
 
 ## Hola, soy José Zenteno 👋
 
-Estudiante de la **Tecnicatura Universitaria en Programación (UTN FRGP)**, enfocado en **Backend** y buscando mi primera experiencia en IT.
+Estudio la **Tecnicatura Universitaria en Programación** en la **UTN FRGP** y busco mi primer trabajo como **desarrollador backend junior**. Trabajo principalmente con **C#, .NET y Java**, y con dos compañeros hice [ZUNOX 3D](https://zunox3d.com.ar), un sistema que ya está en producción.
 
-Vengo de ser **Técnico Electromecánico**, y eso me dejó una forma de trabajar: ante un problema, lo divido en partes, entiendo cada una y recién después escribo código.
+Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí me quedó la costumbre de dividir cada problema en partes antes de ponerme a programar. Tengo disponibilidad inmediata y podés ver más en [josezenteno.dev](https://josezenteno.dev).
 
 ---
 
@@ -37,8 +37,8 @@ Vengo de ser **Técnico Electromecánico**, y eso me dejó una forma de trabajar
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JoseZenteno269/SISTEMA-DE-GESTION-TRASNPORTE">
-        <img src="https://raw.githubusercontent.com/JoseZenteno269/SISTEMA-DE-GESTION-TRASNPORTE/HEAD/docs/Menu.png" width="100%" alt="Sistema de Gestión de Transporte" />
+      <a href="https://github.com/JoseZenteno269/SISTEMA-DE-GESTION-TRANSPORTE">
+        <img src="https://raw.githubusercontent.com/JoseZenteno269/SISTEMA-DE-GESTION-TRANSPORTE/HEAD/docs/Menu.png" width="100%" alt="Sistema de Gestión de Transporte" />
       </a>
       <h3>🚌 Sistema de Gestión de Transporte</h3>
       <p>Gestión completa de una empresa de micros: unidades, choferes, viajes, venta de pasajes con selección de butacas y reportes de recaudación.</p>
@@ -47,7 +47,7 @@ Vengo de ser **Técnico Electromecánico**, y eso me dejó una forma de trabajar
         <img src="https://img.shields.io/badge/POO_y_herencia-334155?style=flat-square" alt="POO" />
         <img src="https://img.shields.io/badge/Archivos_binarios-334155?style=flat-square" alt="Archivos binarios" />
       </p>
-      <a href="https://github.com/JoseZenteno269/SISTEMA-DE-GESTION-TRASNPORTE"><b>Ver repositorio →</b></a>
+      <a href="https://github.com/JoseZenteno269/SISTEMA-DE-GESTION-TRANSPORTE"><b>Ver repositorio →</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/JoseZenteno269/PROYECTO-CLINICA">
@@ -105,6 +105,7 @@ Vengo de ser **Técnico Electromecánico**, y eso me dejó una forma de trabajar
   <img src="./Iconos/csharp.svg" height="44" alt="C#" title="C#" />&emsp;
   <img src="./Iconos/java.svg" height="44" alt="Java" title="Java" />&emsp;
   <img src="./Iconos/C++.svg" height="44" alt="C++" title="C++" />&emsp;
+  <img src="./Iconos/python.svg" height="44" alt="Python" title="Python" />&emsp;
   <img src="./Iconos/javascript.svg" height="44" alt="JavaScript" title="JavaScript" />&emsp;
   <img src="./Iconos/html5.svg" height="44" alt="HTML5" title="HTML5" />&emsp;
   <img src="./Iconos/css_old.svg" height="44" alt="CSS3" title="CSS3" />
@@ -119,7 +120,7 @@ Vengo de ser **Técnico Electromecánico**, y eso me dejó una forma de trabajar
   <img src="./Iconos/postman.svg" height="44" alt="Postman" title="Postman" />
 </p>
 
-* **APIs REST:** ASP.NET Core Web API y Spring Boot (controllers, DTOs, endpoints, JSON), documentadas con Swagger y probadas con Postman.
+* **APIs REST:** ASP.NET Core Web API y Spring Boot (controllers, DTOs, endpoints y JSON), documentadas con Swagger y probadas con Postman.
 * **Arquitectura:** separación en capas (Controllers → Negocio → Datos), DTOs y entidades.
 
 ## 🗄️ Bases de datos
@@ -128,10 +129,7 @@ Vengo de ser **Técnico Electromecánico**, y eso me dejó una forma de trabajar
   <img src="./Iconos/sql-server.svg" height="44" alt="SQL Server" title="SQL Server" />&emsp;
   <img src="./Iconos/mysql-icon-dark.svg" height="44" alt="MySQL" title="MySQL" />&emsp;
   <img src="./Iconos/postgresql.svg" height="44" alt="PostgreSQL" title="PostgreSQL" />&emsp;
-  <!-- <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./Iconos/mongodb-icon-dark.svg" />
-    <img src="./Iconos/mongodb-icon-light.svg" height="44" alt="MongoDB" title="MongoDB" />
-  </picture> -->
+  <img src="./Iconos/sqlite.svg" height="44" alt="SQLite" title="SQLite" />
 </p>
 
 * **SQL:** JOINs, agregaciones, subconsultas, procedimientos almacenados y triggers.
@@ -145,44 +143,46 @@ Vengo de ser **Técnico Electromecánico**, y eso me dejó una forma de trabajar
     <source media="(prefers-color-scheme: dark)" srcset="./Iconos/github_dark.svg" />
     <img src="./Iconos/github_light.svg" height="44" alt="GitHub" title="GitHub" />
   </picture>&emsp;
+  <img src="./Iconos/maven.svg" height="44" alt="Maven" title="Maven" />&emsp;
+  <img src="./Iconos/docker.svg" height="44" alt="Docker" title="Docker" />&emsp;
+  <img src="./Iconos/cloudflare.svg" height="44" alt="Cloudflare" title="Cloudflare" />&emsp;
   <img src="./Iconos/visual-studio.svg" height="44" alt="Visual Studio" title="Visual Studio" />&emsp;
   <img src="./Iconos/vscode.svg" height="44" alt="VS Code" title="VS Code" />&emsp;
   <img src="./Iconos/intellijidea.svg" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA" />&emsp;
   <img src="./Iconos/eclipse.svg" height="44" alt="Eclipse" title="Eclipse" />&emsp;
   <img src="./Iconos/android-studio.svg" height="44" alt="Android Studio" title="Android Studio" />&emsp;
-  <img src="./Iconos/antigravity.svg" height="44" alt="Antigravity" title="Antigravity" />&emsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./Iconos/opencode.svg" />
-    <img src="./Iconos/opencode-dark.svg" height="44" alt="OpenCode" title="OpenCode" />
-  </picture>
+  <img src="./Iconos/antigravity.svg" height="44" alt="Antigravity" title="Antigravity" />
 </p>
 
-## 📚 Actualmente incorporando
+## 🤖 Inteligencia artificial
 
 <p align="left">
-  <img src="./Iconos/android-icon.svg" height="44" alt="Android" title="Android" />&emsp;
-  <img src="./Iconos/sqlite.svg" height="44" alt="SQLite" title="SQLite" />
+  <img src="./Iconos/claude-code.svg" height="44" alt="Claude Code" title="Claude Code" />&emsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Iconos/codex_dark.svg" />
+    <img src="./Iconos/codex_light.svg" height="44" alt="Codex" title="Codex" />
+  </picture>&emsp;
+  <img src="./Iconos/gemini.svg" height="44" alt="Gemini" title="Gemini" />
 </p>
-
-* **Android con Java** (no Kotlin), consumiendo APIs y con persistencia local en **SQLite**.
 
 ---
 
 ## 🌐 Contacto
 
 <p align="left">
-  <a href="https://linkedin.com/in/jose-zenteno-357813235" target="_blank">
-    <img src="./Iconos/linkedin.svg" height="44" alt="LinkedIn" title="LinkedIn" />
-  </a>&emsp;&emsp;
   <a href="https://josezenteno.dev" target="_blank">
     <img src="./Iconos/Logo.svg" height="44" alt="Portfolio" title="Portfolio · josezenteno.dev" />
-  </a>&emsp;&emsp;
+  </a>&emsp;
   <a href="mailto:zentenojose123456@gmail.com" target="_blank">
     <img src="./Iconos/gmail.svg" height="44" alt="Gmail" title="zentenojose123456@gmail.com" />
-  </a>
-  &emsp;&emsp;
+  </a>&emsp;
+  <a href="https://linkedin.com/in/jose-zenteno-357813235" target="_blank">
+    <img src="./Iconos/linkedin.svg" height="44" alt="LinkedIn" title="LinkedIn" />
+  </a>&emsp;
+  <a href="https://wa.me/5491124080590" target="_blank">
+    <img src="./Iconos/whatsapp.svg" height="44" alt="WhatsApp" title="WhatsApp" />
+  </a>&emsp;
   <a href="https://www.instagram.com/jose_z2609/" target="_blank">
     <img src="./Iconos/instagram-icon.svg" height="44" alt="Instagram" title="Instagram" />
   </a>
- 
 </p>
