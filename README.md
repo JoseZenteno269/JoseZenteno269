@@ -20,8 +20,8 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
       </a>
       <h3>🖨️ ZUNOX 3D · Gestión de pedidos de impresión 3D</h3>
       <p>
-        <img src="https://img.shields.io/badge/🟢_En_producción-zunox3d.com.ar-22C55E?style=flat-square" alt="En producción" />
-        <img src="https://img.shields.io/badge/👥_Proyecto_en_equipo-3_personas-334155?style=flat-square" alt="Proyecto en equipo" />
+        <img src="https://img.shields.io/badge/🟢_En_producción-zunox3d.com.ar-2FE08F?style=flat-square" alt="En producción" />
+        <img src="https://img.shields.io/badge/👥_Proyecto_en_equipo-3_personas-3A4149?style=flat-square" alt="Proyecto en equipo" />
       </p>
       <p>Sitio y sistema interno de un emprendimiento real de impresión 3D: catálogo público, panel de administración de clientes y pedidos, link de seguimiento para cada cliente y avisos automáticos por mail. Está online y en uso.</p>
       <p>
@@ -44,8 +44,8 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
       <p>Gestión completa de una empresa de micros: unidades, choferes, viajes, venta de pasajes con selección de butacas y reportes de recaudación.</p>
       <p>
         <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-        <img src="https://img.shields.io/badge/POO_y_herencia-334155?style=flat-square" alt="POO" />
-        <img src="https://img.shields.io/badge/Archivos_binarios-334155?style=flat-square" alt="Archivos binarios" />
+        <img src="https://img.shields.io/badge/POO_y_herencia-3A4149?style=flat-square" alt="POO" />
+        <img src="https://img.shields.io/badge/Archivos_binarios-3A4149?style=flat-square" alt="Archivos binarios" />
       </p>
       <a href="https://github.com/JoseZenteno269/SISTEMA-DE-GESTION-TRANSPORTE"><b>Ver repositorio →</b></a>
     </td>
@@ -59,7 +59,7 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
         <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
         <img src="https://img.shields.io/badge/ASP.NET_Web_Forms-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET" />
         <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-        <img src="https://img.shields.io/badge/Stored_Procedures-334155?style=flat-square" alt="Stored Procedures" />
+        <img src="https://img.shields.io/badge/Stored_Procedures-3A4149?style=flat-square" alt="Stored Procedures" />
       </p>
       <a href="https://github.com/JoseZenteno269/PROYECTO-CLINICA"><b>Ver repositorio →</b></a>
     </td>
@@ -88,7 +88,7 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/JDBC-334155?style=flat-square" alt="JDBC" />
+        <img src="https://img.shields.io/badge/JDBC-3A4149?style=flat-square" alt="JDBC" />
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
         <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
       </p>
