@@ -8,10 +8,6 @@ Estudio la **Tecnicatura Universitaria en Programación** en la **UTN FRGP** y b
 
 Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí me quedó la costumbre de dividir cada problema en partes antes de ponerme a programar. Tengo disponibilidad inmediata y podés ver más en [josezenteno.dev](https://josezenteno.dev).
 
-## 🕒 En qué ando
-
-<p align="center"><img src="./assets/recorrido.svg" width="100%" alt="Línea de tiempo: portafolio ES/EN (dic 2026), login-google (dic 2026), ZUNOX 3D en producción (nov 2026), Tienda Tecnológica 2.0 (sep 2026), Tienda Tecnológica (ago 2026), Gestión Clínica (jun 2026), Gestión de Transporte (nov 2025)" /></p>
-
 ---
 
 ## 🚀 Proyectos destacados
@@ -126,8 +122,6 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
   <img src="./Iconos/html5.svg" height="44" alt="HTML5" title="HTML5" />&emsp;
   <img src="./Iconos/css_old.svg" height="44" alt="CSS3" title="CSS3" />
 </p>
-
-* **HTML, CSS y JavaScript sin frameworks:** mi portafolio [josezenteno.dev](https://josezenteno.dev) y el sitio de ZUNOX 3D, adaptados a celular, tablet y PC.
 
 ## 🗄️ Bases de datos
 
