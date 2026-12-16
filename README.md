@@ -8,6 +8,10 @@ Estudio la **Tecnicatura Universitaria en Programación** en la **UTN FRGP** y b
 
 Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí me quedó la costumbre de dividir cada problema en partes antes de ponerme a programar. Tengo disponibilidad inmediata y podés ver más en [josezenteno.dev](https://josezenteno.dev).
 
+## 🕒 En qué ando
+
+<p align="center"><img src="./assets/recorrido.svg" width="100%" alt="Línea de tiempo: portafolio ES/EN (dic 2026), login-google (dic 2026), ZUNOX 3D en producción (nov 2026), Tienda Tecnológica 2.0 (sep 2026), Tienda Tecnológica (ago 2026), Gestión Clínica (jun 2026), Gestión de Transporte (nov 2025)" /></p>
+
 ---
 
 ## 🚀 Proyectos destacados
@@ -99,21 +103,13 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
 
 ---
 
-## 💻 Lenguajes
+## ⚙️ Backend
 
 <p align="left">
   <img src="./Iconos/csharp.svg" height="44" alt="C#" title="C#" />&emsp;
   <img src="./Iconos/java.svg" height="44" alt="Java" title="Java" />&emsp;
   <img src="./Iconos/C++.svg" height="44" alt="C++" title="C++" />&emsp;
   <img src="./Iconos/python.svg" height="44" alt="Python" title="Python" />&emsp;
-  <img src="./Iconos/javascript.svg" height="44" alt="JavaScript" title="JavaScript" />&emsp;
-  <img src="./Iconos/html5.svg" height="44" alt="HTML5" title="HTML5" />&emsp;
-  <img src="./Iconos/css_old.svg" height="44" alt="CSS3" title="CSS3" />
-</p>
-
-## ⚙️ Backend y APIs
-
-<p align="left">
   <img src="./Iconos/dotnet.svg" height="44" alt=".NET" title=".NET" />&emsp;
   <img src="./Iconos/spring.svg" height="44" alt="Spring Boot" title="Spring Boot" />&emsp;
   <img src="./Iconos/swagger.svg" height="44" alt="Swagger" title="Swagger / OpenAPI" />&emsp;
@@ -122,6 +118,16 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
 
 * **APIs REST:** ASP.NET Core Web API y Spring Boot (controllers, DTOs, endpoints y JSON), documentadas con Swagger y probadas con Postman.
 * **Arquitectura:** separación en capas (Controllers → Negocio → Datos), DTOs y entidades.
+
+## 🎨 Frontend
+
+<p align="left">
+  <img src="./Iconos/javascript.svg" height="44" alt="JavaScript" title="JavaScript" />&emsp;
+  <img src="./Iconos/html5.svg" height="44" alt="HTML5" title="HTML5" />&emsp;
+  <img src="./Iconos/css_old.svg" height="44" alt="CSS3" title="CSS3" />
+</p>
+
+* **HTML, CSS y JavaScript sin frameworks:** mi portafolio [josezenteno.dev](https://josezenteno.dev) y el sitio de ZUNOX 3D, adaptados a celular, tablet y PC.
 
 ## 🗄️ Bases de datos
 
@@ -165,6 +171,13 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
   <img src="./Iconos/gemini.svg" height="44" alt="Gemini" title="Gemini" />
 </p>
 
+## 🟧 Actividad en GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoseZenteno269/JoseZenteno269/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/JoseZenteno269/JoseZenteno269/output/snake-light.svg" width="100%" alt="Gráfico de contribuciones de GitHub animado" />
+</picture>
+
 ---
 
 ## 🌐 Contacto
@@ -186,3 +199,6 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
     <img src="./Iconos/instagram-icon.svg" height="44" alt="Instagram" title="Instagram" />
   </a>
 </p>
+
+<br />
+<p align="center"><img src="./assets/footer.svg" width="100%" alt="git push origin main · Everything up-to-date" /></p>

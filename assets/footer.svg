@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="t d">
+  <title id="t">git push origin main · Everything up-to-date</title>
+  <desc id="d">Banner animado estilo terminal simulando git push origin main con barra de progreso y estado Everything up-to-date.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1C2024"/>
+      <stop offset="1" stop-color="#101214"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="typing">
+      <rect x="60" y="24" width="264" height="36">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0.0000;0.0082;0.0164;0.0245;0.0327;0.0409;0.0491;0.0573;0.0655;0.0736;0.0818;0.0900;0.0982;0.1064;0.1145;0.1227;0.1309;0.1391;0.1473;0.1555;0.1636;0.1718;0.1800;0.9700;1.0000"
+          values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;264;0"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: Consolas, "Cascadia Code", "SFMono-Regular", Menlo, "Courier New", monospace; }
+    .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+
+    .typed { clip-path: url(#typing); }
+    .cursor { animation: cursorCycle 10s linear infinite; }
+
+    .line-2 { opacity: 0; animation: showLine2 10s linear infinite; }
+    .pct    { opacity: 0; animation: showPct 10s linear infinite; }
+    .line-3 { opacity: 0; animation: showLine3 10s linear infinite; }
+
+    @keyframes cursorCycle {
+      0%, 19%   { opacity: 1; }
+      20%, 99%  { opacity: 0; }
+      100%      { opacity: 1; }
+    }
+    @keyframes showLine2 {
+      0%, 20%   { opacity: 0; }
+      22%, 96%  { opacity: 1; }
+      98%, 100% { opacity: 0; }
+    }
+    @keyframes showPct {
+      0%, 51%   { opacity: 0; }
+      53%, 96%  { opacity: 1; }
+      98%, 100% { opacity: 0; }
+    }
+    @keyframes showLine3 {
+      0%, 54%   { opacity: 0; }
+      56%, 96%  { opacity: 1; }
+      98%, 100% { opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .typed { clip-path: none; }
+      .cursor { animation: none; display: none; }
+      .line-2, .pct, .line-3 { animation: none; opacity: 1; }
+      .cell { fill: #FF7A45; }
+    }
+  </style>
+
+  <!-- Fondo -->
+  <rect width="1200" height="150" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="150" rx="18" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="149" rx="18" fill="none" stroke="#FF7A45" stroke-opacity="0.25"/>
+
+  <!-- Línea 1: comando -->
+  <g class="typed">
+    <text x="60" y="48" class="mono" font-size="20" textLength="264" lengthAdjust="spacingAndGlyphs"><tspan fill="#FF7A45">$</tspan><tspan fill="#EEF1F3"> git push origin main</tspan></text>
+  </g>
+  <rect class="cursor" x="62" y="30" width="10" height="22" fill="#FF7A45">
+    <animate attributeName="x" dur="10s" repeatCount="indefinite" calcMode="discrete"
+      keyTimes="0.0000;0.0082;0.0164;0.0245;0.0327;0.0409;0.0491;0.0573;0.0655;0.0736;0.0818;0.0900;0.0982;0.1064;0.1145;0.1227;0.1309;0.1391;0.1473;0.1555;0.1636;0.1718;0.1800;0.9700;1.0000"
+      values="62;74;86;98;110;122;134;146;158;170;182;194;206;218;230;242;254;266;278;290;302;314;326;326;62"/>
+  </rect>
+
+  <!-- Línea 2: barra de progreso -->
+  <g class="line-2">
+    <text x="60" y="86" class="mono" font-size="18" fill="#A8B1BA">Writing objects:</text>
+    <rect class="cell" x="250" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.23;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="268" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.24;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="286" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="304" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.26;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="322" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.27;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="340" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.28;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="358" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.29;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="376" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.30;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="394" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.31;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="412" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.32;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="430" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.33;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="448" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.34;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="466" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.35;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="484" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.36;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="502" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.37;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="520" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.38;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="538" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.39;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="556" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.40;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="574" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.41;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="592" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.42;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="610" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.43;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="628" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.44;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="646" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.45;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="664" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.46;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="682" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.47;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="700" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.48;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="718" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.49;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="736" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.50;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="754" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.51;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+    <rect class="cell" x="772" y="73" width="14" height="14" rx="3" fill="#FF7A45"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.52;0.97;1" values="#3A4149;#FF7A45;#3A4149;#3A4149"/></rect>
+  </g>
+  <text x="804" y="86" class="mono pct" font-size="18" fill="#A8B1BA">100%</text>
+
+  <!-- Línea 3: resultado -->
+  <text x="60" y="122" class="mono line-3" font-size="18" fill="#2FE08F">Everything up-to-date</text>
+</svg>
