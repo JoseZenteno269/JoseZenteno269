@@ -123,6 +123,8 @@ Antes trabajé en soporte técnico y soy **Técnico Electromecánico**, de ahí 
   <img src="./Iconos/css_old.svg" height="44" alt="CSS3" title="CSS3" />
 </p>
 
+* **HTML, CSS y JavaScript sin frameworks:** mi portafolio [josezenteno.dev](https://josezenteno.dev) y el sitio de ZUNOX 3D, adaptados a celular, tablet y PC.
+
 ## 🗄️ Bases de datos
 
 <p align="left">
